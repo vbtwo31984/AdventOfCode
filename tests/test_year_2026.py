@@ -130,3 +130,36 @@ class TestDay03:
 
         result = day.solve_part2()
         assert result == 196
+
+
+class TestDay04:
+    """Test Day 4 solution."""
+    data = """rgbrgbrgbr
+    ?rv
+    o??v???y
+    ??bg?v??
+    ??b?????
+    ???""".splitlines()
+
+    def test_solve_part1_sample(self):
+        """Test part 1 with sample input."""
+        # TODO: Add sample input and expected result when puzzle is implemented
+        from src.year_2026.day_04 import Day04
+
+        day = Day04(input_file=None)
+        day.data = self.data
+
+        result = day.solve_part1()
+        assert result == 16
+
+    def test_solve_part2_sample(self):
+        """Test part 2 with sample input."""
+        # TODO: Add sample input and expected result when puzzle is implemented
+        from src.year_2026.day_04 import Day04
+
+        day = Day04(input_file=None)
+        day.data = ["rro???g?g?????r???????g???yy?v?o???vb?g???y??v?or????r?o????????r??v?r"]
+
+        # Placeholder test - will need to be updated with actual puzzle
+        result = day.solve_part2()
+        assert result == 16
