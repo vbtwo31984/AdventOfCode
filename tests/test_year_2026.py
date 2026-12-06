@@ -1,0 +1,51 @@
+"""
+Tests for 2026 Advent of Code solutions.
+"""
+
+import pytest
+from src.year_2026.day_01 import Day01
+
+
+class TestDay01:
+    """Test Day 1 solution."""
+    data = """57
+    57
+    55
+    57
+    76
+    78
+    57
+    45
+    43
+    78
+    43
+    76
+    43
+    78
+    57
+    45
+    57
+    76
+    43
+    43
+    76""".splitlines()
+
+    def test_solve_part1_sample(self):
+        """Test part 1 with sample input."""
+        # TODO: Add sample input and expected result when puzzle is implemented
+        day = Day01(input_file=None)
+        day.data = self.data
+
+        # Placeholder test - will need to be updated with actual puzzle
+        result = day.solve_part1()
+        assert result == 186276
+
+    def test_solve_part2_sample(self):
+        """Test part 2 with sample input."""
+        # TODO: Add sample input and expected result when puzzle is implemented
+        day = Day01(input_file=None)
+        day.data = self.data
+
+        # Placeholder test - will need to be updated with actual puzzle
+        result = day.solve_part2()
+        assert result == 193050
