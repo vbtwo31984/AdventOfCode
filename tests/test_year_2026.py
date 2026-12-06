@@ -49,3 +49,51 @@ class TestDay01:
         # Placeholder test - will need to be updated with actual puzzle
         result = day.solve_part2()
         assert result == 193050
+
+
+class TestDay02:
+    """Test Day 2 solution."""
+    
+    def test_solve_part1_sample(self):
+        """Test part 1 with sample input."""
+        # TODO: Add sample input and expected result when puzzle is implemented
+        from src.year_2026.day_02 import Day02
+        
+        day = Day02(input_file=None)
+        day.data = "obbvb"
+        result = day.solve_part1()
+        assert result == 16
+
+        day.data = "roygbv"
+        result = day.solve_part1()
+        assert result == 11
+
+        day.data = "vbgyor"
+        result = day.solve_part1()
+        assert result == 30
+
+        day.data = "vvvvvv"
+        result = day.solve_part1()
+        assert result == 35
+    
+    def test_solve_part2_sample(self):
+        """Test part 2 with sample input."""
+        # TODO: Add sample input and expected result when puzzle is implemented
+        from src.year_2026.day_02 import Day02
+        
+        day = Day02(input_file=None)
+        day.data = "rybryb"
+        result = day.solve_part2()
+        assert result == 32
+
+        day.data = "vrvbvg"
+        result = day.solve_part2()
+        assert result == 33
+
+        day.data = "groovyyoyo"
+        result = day.solve_part2()
+        assert result == 55
+
+        day.data = "roygbvroygbvroygbv"
+        result = day.solve_part2()
+        assert result == 103
