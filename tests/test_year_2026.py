@@ -186,3 +186,33 @@ class TestDay05:
         day.data = self.data
 
         assert day.solve_part2() == 35332647
+
+
+class TestDay06:
+    """Test Day 6 solution."""
+    data = """7-8
+    6-9,8
+    1-4,6
+    5-7,6,2
+    9-2,4
+    3-1
+    8-3""".splitlines()
+
+    def test_solve_part1_sample(self):
+        """Test part 1 with sample input."""
+        from src.year_2026.day_06 import Day06
+
+        day = Day06(input_file=None)
+        day.data = self.data
+
+        assert day.solve_part1() == 6
+
+    def test_solve_part2_sample(self):
+        """Test part 2 with sample input."""
+        from src.year_2026.day_06 import Day06
+
+        day = Day06(input_file=None)
+        day.data = self.data
+
+        anchors = {1: (11, 20), 2: (10, 22), 3: (12, 20)}
+        assert day.solve_part2(anchors=anchors, target=7) == "12,22"
