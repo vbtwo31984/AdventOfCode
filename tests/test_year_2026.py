@@ -163,3 +163,26 @@ class TestDay04:
         # Placeholder test - will need to be updated with actual puzzle
         result = day.solve_part2()
         assert result == 16
+
+
+class TestDay05:
+    """Test Day 5 solution."""
+    data = ["[9] [*9] [/2] [1->9] [oct] [bksp]"]
+
+    def test_solve_part1_sample(self):
+        """Test part 1 with sample input."""
+        from src.year_2026.day_05 import Day05
+
+        day = Day05(input_file=None)
+        day.data = self.data
+
+        assert day.solve_part1() == 4268
+
+    def test_solve_part2_sample(self):
+        """Test part 2 with sample input."""
+        from src.year_2026.day_05 import Day05
+
+        day = Day05(input_file=None)
+        day.data = self.data
+
+        assert day.solve_part2() == 35332647
